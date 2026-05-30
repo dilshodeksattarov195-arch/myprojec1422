@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "smsfelete",
+        "uuid": 3537936,
+        "checksum": "ar0gin"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
